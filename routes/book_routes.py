@@ -53,21 +53,61 @@ def update_book_by_id(body:bookCreate,id:int):
 def return_book(id:int,member_id:int):
     result_dict,success = repo.set_avaliable(id,member_id,val="return")
     if not success:
-        if result_dict.get("error")=="Book not found":
+        if result_dict.get("error")=="book not found":
             raise HTTPException(status_code=404,detail="book not found")
         
-        raise HTTPException(status_code=400,detail="you cannot return because the book ois not borrwed")
+        elif result_dict.get("error")=="member not found":
+            logger.warning("member not found")
+            raise HTTPException(status_code=404,detail="member not found")
+        
+        
+        
+        elif result_dict.get("error")=="not avaliable to borrow":
+           logger.warning("member not avaliable to borrow") 
+           raise HTTPException(status_code=400,detail="member not avaliable to borrow")
+        
+        
+        elif result_dict.get("error")=="book borrowed":
+            logger.warning("book not borrowed")
+            raise HTTPException(status_code=400,detail="book not borrowed")
+        
+        
+        else:
+            logger.warning("you not borred this book")
+            raise HTTPException(status_code=400,detail="you not borrowed this book")
+        
+
     return result_dict 
     
 
 
+
+   
+   
 @router.patch("/{id}/borrow/{member_id}")
 def borrow_book(id:int,member_id:int):
     result_dict,success = repo.set_avaliable(id,member_id,val="borrow")
     if not success:
-        if result_dict.get("error")=="Book not found":
+        if result_dict.get("error")=="book not found":
+            logger.warning("book not found")
             raise HTTPException(status_code=404,detail="book not found")
         
-        raise HTTPException(status_code=400,detail="book alrredy borred")
-    
-    return result_dict
+        
+        elif result_dict.get("error")=="member not found":
+            logger.warning("member not found")
+            raise HTTPException(status_code=404,detail="member not found")
+        
+        
+        elif  result_dict.get("error")=="not avaliable to borrow":
+            logger.warning("member not avaliable to borrow")
+            raise HTTPException(status_code=400,detail="member not avaliable to borrow")
+        
+        elif result_dict.get("error")=="not avaliable":
+            logger.warning("book not avaliable")
+            raise HTTPException(status_code=400,detail="book not avaliable")
+        
+        else:
+            logger.warning("book alrredy borred")
+            raise HTTPException(status_code=400,detail="book alrredy borred")
+    logger.info("success activated")
+    return result_dict   

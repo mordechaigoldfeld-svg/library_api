@@ -35,6 +35,6 @@ def get_books_genre():
 
 @router.get("/top-member")
 def get_top_member():
-    pass
+    return mrepo.top_member()
 
 

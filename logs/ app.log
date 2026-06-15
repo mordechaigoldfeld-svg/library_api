@@ -1473,3 +1473,551 @@
 2026-06-15 10:26:10,030 | INFO | trying to create a new book
 2026-06-15 10:26:10,046 | INFO | succes create
 2026-06-15 10:26:32,417 | INFO | book id:7 borrowed by 77
+2026-06-15 11:15:28,653 | INFO | testing the logger system
+2026-06-15 11:17:56,922 | INFO | testing the logger system
+2026-06-15 11:19:29,792 | INFO | testing the logger system
+2026-06-15 11:20:04,004 | INFO | testing the logger system
+2026-06-15 11:20:22,546 | INFO | testing the logger system
+2026-06-15 11:21:57,110 | INFO | testing the logger system
+2026-06-15 11:22:49,814 | INFO | testing the logger system
+2026-06-15 11:23:05,256 | INFO | testing the logger system
+2026-06-15 11:23:16,150 | INFO | testing the logger system
+2026-06-15 11:23:29,378 | INFO | testing the logger system
+2026-06-15 11:23:38,604 | INFO | testing the logger system
+2026-06-15 11:23:48,651 | INFO | testing the logger system
+2026-06-15 11:37:29,720 | INFO | testing the logger system
+2026-06-15 11:37:30,328 | INFO | testing the logger system
+2026-06-15 11:37:44,453 | INFO | connect by darabase
+2026-06-15 11:37:44,453 | INFO | trying to get all books
+2026-06-15 11:37:44,467 | INFO | success get all
+2026-06-15 11:38:07,452 | WARNING | Book id:67 not found in database
+2026-06-15 11:39:00,766 | INFO | testing the logger system
+2026-06-15 11:39:03,364 | INFO | testing the logger system
+2026-06-15 11:39:04,960 | INFO | testing the logger system
+2026-06-15 11:39:15,644 | INFO | testing the logger system
+2026-06-15 11:39:17,141 | INFO | testing the logger system
+2026-06-15 11:39:46,758 | INFO | testing the logger system
+2026-06-15 11:39:49,934 | WARNING | Book id:1 borrowed by 1
+2026-06-15 11:40:00,534 | INFO | connect by darabase
+2026-06-15 11:40:00,535 | INFO | trying to get all books
+2026-06-15 11:40:00,540 | INFO | success get all
+2026-06-15 11:40:21,535 | WARNING | Book id:1 borrowed by 1
+2026-06-15 11:40:29,890 | INFO | book id:1 is avaliabe
+2026-06-15 11:40:40,032 | INFO | book id:1 borrowed by 1
+2026-06-15 11:40:56,287 | INFO | book id:1 is avaliabe
+2026-06-15 11:41:00,482 | WARNING | the book is not avaliable
+2026-06-15 11:41:17,126 | INFO | book id:1 borrowed by 56
+2026-06-15 11:41:19,693 | WARNING | Book id:1 borrowed by 56
+2026-06-15 11:45:26,622 | INFO | testing the logger system
+2026-06-15 11:45:29,531 | INFO | testing the logger system
+2026-06-15 11:45:31,020 | INFO | testing the logger system
+2026-06-15 11:45:33,329 | INFO | testing the logger system
+2026-06-15 11:45:58,831 | INFO | testing the logger system
+2026-06-15 11:47:37,578 | WARNING | Book id:1 borrowed by 1
+2026-06-15 11:48:22,454 | WARNING | Book id:90 not found in database
+2026-06-15 11:49:45,336 | INFO | book id:3 borrowed by 1
+2026-06-15 11:50:51,701 | WARNING | the book is not avaliable
+2026-06-15 11:52:19,868 | INFO | testing the logger system
+2026-06-15 11:52:59,625 | INFO | testing the logger system
+2026-06-15 11:53:33,349 | INFO | testing the logger system
+2026-06-15 11:53:50,125 | INFO | testing the logger system
+2026-06-15 11:55:01,517 | INFO | testing the logger system
+2026-06-15 11:55:11,596 | INFO | testing the logger system
+2026-06-15 11:56:36,178 | INFO | testing the logger system
+2026-06-15 11:56:50,852 | INFO | testing the logger system
+2026-06-15 11:57:12,026 | INFO | testing the logger system
+2026-06-15 11:57:18,578 | INFO | testing the logger system
+2026-06-15 11:58:41,951 | INFO | testing the logger system
+2026-06-15 11:58:55,142 | INFO | testing the logger system
+2026-06-15 11:59:10,263 | INFO | testing the logger system
+2026-06-15 11:59:16,656 | INFO | testing the logger system
+2026-06-15 12:00:22,632 | INFO | testing the logger system
+2026-06-15 12:01:35,919 | INFO | testing the logger system
+2026-06-15 12:01:52,364 | INFO | testing the logger system
+2026-06-15 12:01:56,343 | INFO | testing the logger system
+2026-06-15 12:02:11,296 | INFO | testing the logger system
+2026-06-15 12:02:25,679 | INFO | testing the logger system
+2026-06-15 12:04:23,167 | INFO | testing the logger system
+2026-06-15 12:04:23,769 | INFO | testing the logger system
+2026-06-15 12:04:25,693 | INFO | trying to get all members
+2026-06-15 12:04:59,520 | INFO | connect by darabase
+2026-06-15 12:04:59,520 | INFO | trying to get all books
+2026-06-15 12:04:59,536 | INFO | success get all
+2026-06-15 12:05:47,259 | INFO | testing the logger system
+2026-06-15 12:05:49,600 | INFO | testing the logger system
+2026-06-15 12:05:55,040 | INFO | testing the logger system
+2026-06-15 12:05:58,290 | INFO | testing the logger system
+2026-06-15 12:06:53,679 | INFO | testing the logger system
+2026-06-15 12:07:00,299 | INFO | testing the logger system
+2026-06-15 12:07:04,697 | INFO | testing the logger system
+2026-06-15 12:07:07,867 | INFO | testing the logger system
+2026-06-15 12:07:09,031 | INFO | testing the logger system
+2026-06-15 12:07:15,009 | INFO | testing the logger system
+2026-06-15 12:07:18,312 | INFO | testing the logger system
+2026-06-15 12:08:31,755 | INFO | testing the logger system
+2026-06-15 12:08:42,003 | INFO | testing the logger system
+2026-06-15 12:09:04,547 | INFO | testing the logger system
+2026-06-15 12:09:06,465 | INFO | testing the logger system
+2026-06-15 12:09:30,440 | INFO | testing the logger system
+2026-06-15 12:09:39,537 | INFO | testing the logger system
+2026-06-15 12:09:40,762 | INFO | testing the logger system
+2026-06-15 12:09:46,266 | INFO | testing the logger system
+2026-06-15 12:09:52,204 | INFO | testing the logger system
+2026-06-15 12:09:55,563 | INFO | testing the logger system
+2026-06-15 12:09:57,147 | INFO | testing the logger system
+2026-06-15 12:10:15,025 | INFO | testing the logger system
+2026-06-15 12:11:14,904 | INFO | testing the logger system
+2026-06-15 12:12:48,889 | INFO | testing the logger system
+2026-06-15 12:13:02,530 | INFO | testing the logger system
+2026-06-15 12:13:05,894 | INFO | testing the logger system
+2026-06-15 12:13:08,813 | INFO | testing the logger system
+2026-06-15 12:13:12,448 | INFO | testing the logger system
+2026-06-15 12:13:15,167 | INFO | testing the logger system
+2026-06-15 12:13:16,408 | INFO | testing the logger system
+2026-06-15 12:13:23,539 | INFO | testing the logger system
+2026-06-15 12:14:43,678 | INFO | testing the logger system
+2026-06-15 12:14:50,176 | INFO | testing the logger system
+2026-06-15 12:15:03,589 | INFO | testing the logger system
+2026-06-15 12:15:12,214 | INFO | testing the logger system
+2026-06-15 12:15:19,116 | INFO | book id:2 borrowed by 2
+2026-06-15 12:15:21,929 | WARNING | Book id:2 borrowed by 2
+2026-06-15 12:15:53,398 | INFO | trying to get all members
+2026-06-15 12:22:33,039 | INFO | testing the logger system
+2026-06-15 12:22:37,580 | INFO | testing the logger system
+2026-06-15 12:23:00,240 | INFO | testing the logger system
+2026-06-15 12:23:08,949 | INFO | testing the logger system
+2026-06-15 12:23:13,732 | INFO | testing the logger system
+2026-06-15 12:23:16,938 | INFO | testing the logger system
+2026-06-15 12:25:27,445 | INFO | testing the logger system
+2026-06-15 12:25:46,378 | INFO | testing the logger system
+2026-06-15 12:25:51,310 | INFO | testing the logger system
+2026-06-15 12:28:22,028 | INFO | testing the logger system
+2026-06-15 12:31:47,240 | INFO | testing the logger system
+2026-06-15 12:32:03,792 | INFO | testing the logger system
+2026-06-15 12:32:56,621 | INFO | testing the logger system
+2026-06-15 12:33:23,960 | INFO | testing the logger system
+2026-06-15 12:33:28,776 | INFO | testing the logger system
+2026-06-15 12:35:14,750 | INFO | testing the logger system
+2026-06-15 12:35:19,752 | INFO | testing the logger system
+2026-06-15 12:35:34,034 | INFO | testing the logger system
+2026-06-15 12:35:38,832 | INFO | testing the logger system
+2026-06-15 12:40:44,150 | INFO | testing the logger system
+2026-06-15 12:41:08,433 | INFO | testing the logger system
+2026-06-15 12:41:37,989 | INFO | testing the logger system
+2026-06-15 12:41:48,535 | INFO | testing the logger system
+2026-06-15 12:41:55,084 | INFO | testing the logger system
+2026-06-15 12:57:37,843 | INFO | testing the logger system
+2026-06-15 12:58:24,185 | INFO | testing the logger system
+2026-06-15 12:58:25,056 | INFO | testing the logger system
+2026-06-15 13:01:05,691 | WARNING | Book id:4 borrowed by 4
+2026-06-15 13:33:14,456 | INFO | testing the logger system
+2026-06-15 13:33:15,405 | INFO | testing the logger system
+2026-06-15 13:33:23,958 | INFO | 3:succes desactivate
+2026-06-15 14:12:40,126 | INFO | testing the logger system
+2026-06-15 14:12:41,106 | INFO | testing the logger system
+2026-06-15 14:14:57,121 | INFO | book id:4 borrowed by 1
+2026-06-15 14:15:36,203 | WARNING | Book id:6 borrowed by 3
+2026-06-15 14:16:12,606 | INFO | book id:6 borrowed by 1
+2026-06-15 14:18:38,971 | INFO | testing the logger system
+2026-06-15 14:18:41,163 | INFO | testing the logger system
+2026-06-15 14:48:15,916 | INFO | testing the logger system
+2026-06-15 14:48:16,942 | INFO | testing the logger system
+2026-06-15 14:48:21,269 | WARNING | book alrredy borred
+2026-06-15 14:49:45,494 | INFO | testing the logger system
+2026-06-15 14:49:49,391 | WARNING | book not found
+2026-06-15 14:49:58,002 | WARNING | book not found
+2026-06-15 14:50:02,659 | WARNING | book not found
+2026-06-15 14:50:10,365 | WARNING | book not found
+2026-06-15 14:54:49,860 | INFO | testing the logger system
+2026-06-15 14:54:51,292 | INFO | testing the logger system
+2026-06-15 14:55:00,583 | INFO | testing the logger system
+2026-06-15 14:55:08,894 | INFO | testing the logger system
+2026-06-15 14:55:21,783 | INFO | testing the logger system
+2026-06-15 14:55:59,586 | INFO | testing the logger system
+2026-06-15 14:56:11,692 | INFO | testing the logger system
+2026-06-15 14:56:18,165 | INFO | testing the logger system
+2026-06-15 14:56:23,888 | INFO | testing the logger system
+2026-06-15 14:56:28,013 | INFO | testing the logger system
+2026-06-15 14:56:35,049 | INFO | testing the logger system
+2026-06-15 14:56:37,954 | INFO | testing the logger system
+2026-06-15 14:56:44,398 | INFO | testing the logger system
+2026-06-15 14:56:53,647 | INFO | testing the logger system
+2026-06-15 14:56:57,606 | INFO | testing the logger system
+2026-06-15 14:57:52,319 | INFO | testing the logger system
+2026-06-15 14:58:12,184 | WARNING | book not found
+2026-06-15 14:58:22,163 | WARNING | book not found
+2026-06-15 14:58:28,413 | WARNING | book not found
+2026-06-15 14:58:34,168 | WARNING | book not found
+2026-06-15 14:59:12,403 | INFO | testing the logger system
+2026-06-15 15:01:51,691 | INFO | testing the logger system
+2026-06-15 15:01:53,393 | INFO | testing the logger system
+2026-06-15 15:02:20,380 | INFO | testing the logger system
+2026-06-15 15:02:31,424 | INFO | testing the logger system
+2026-06-15 15:02:32,824 | INFO | testing the logger system
+2026-06-15 15:02:36,749 | INFO | testing the logger system
+2026-06-15 15:02:43,936 | INFO | testing the logger system
+2026-06-15 15:02:50,260 | WARNING | book alrredy borred
+2026-06-15 15:03:03,592 | WARNING | book not found
+2026-06-15 15:03:13,676 | WARNING | book alrredy borred
+2026-06-15 15:03:49,228 | WARNING | member not found
+2026-06-15 15:04:04,701 | WARNING | book alrredy borred
+2026-06-15 15:04:11,879 | WARNING | book alrredy borred
+2026-06-15 15:04:41,771 | INFO | book id:8 borrowed by 1
+2026-06-15 15:04:41,772 | INFO | success activated
+2026-06-15 15:04:46,156 | WARNING | book alrredy borred
+2026-06-15 15:05:13,345 | WARNING | book alrredy borred
+2026-06-15 15:05:22,273 | WARNING | book alrredy borred
+2026-06-15 15:05:42,378 | WARNING | book alrredy borred
+2026-06-15 15:05:58,117 | WARNING | Book id:9 borrowed by 3
+2026-06-15 15:05:58,118 | WARNING | book alrredy borred
+2026-06-15 15:06:10,646 | WARNING | Book id:9 borrowed by 3
+2026-06-15 15:06:10,647 | WARNING | book alrredy borred
+2026-06-15 15:07:13,511 | WARNING | book alrredy borred
+2026-06-15 15:07:27,550 | WARNING | book alrredy borred
+2026-06-15 15:07:51,003 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:07:51,003 | WARNING | book alrredy borred
+2026-06-15 15:08:41,341 | WARNING | book not found
+2026-06-15 15:08:51,056 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:08:51,057 | WARNING | book alrredy borred
+2026-06-15 15:10:51,403 | WARNING | member not found
+2026-06-15 15:11:39,409 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:11:39,410 | WARNING | book alrredy borred
+2026-06-15 15:12:24,941 | INFO | testing the logger system
+2026-06-15 15:13:53,392 | INFO | testing the logger system
+2026-06-15 15:13:54,742 | INFO | testing the logger system
+2026-06-15 15:14:11,928 | INFO | testing the logger system
+2026-06-15 15:14:14,984 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:14:14,985 | WARNING | book alrredy borred
+2026-06-15 15:14:52,878 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:14:52,879 | WARNING | book alrredy borred
+2026-06-15 15:16:15,097 | INFO | testing the logger system
+2026-06-15 15:16:17,215 | INFO | testing the logger system
+2026-06-15 15:16:18,727 | INFO | testing the logger system
+2026-06-15 15:16:20,449 | INFO | testing the logger system
+2026-06-15 15:16:23,365 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:16:23,365 | WARNING | book alrredy borred
+2026-06-15 15:17:02,122 | INFO | testing the logger system
+2026-06-15 15:17:04,341 | INFO | testing the logger system
+2026-06-15 15:18:12,615 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:18:12,616 | WARNING | book alrredy borred
+2026-06-15 15:18:52,904 | INFO | testing the logger system
+2026-06-15 15:18:54,582 | INFO | testing the logger system
+2026-06-15 15:18:55,981 | INFO | testing the logger system
+2026-06-15 15:18:59,159 | INFO | testing the logger system
+2026-06-15 15:19:00,499 | INFO | testing the logger system
+2026-06-15 15:19:03,150 | INFO | testing the logger system
+2026-06-15 15:19:08,681 | INFO | testing the logger system
+2026-06-15 15:19:10,890 | INFO | testing the logger system
+2026-06-15 15:19:13,940 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:19:13,940 | INFO | {'error': 'you cannot borrow this book because its  borrowed'}
+2026-06-15 15:19:13,940 | WARNING | book alrredy borred
+2026-06-15 15:19:59,545 | INFO | testing the logger system
+2026-06-15 15:20:08,331 | INFO | testing the logger system
+2026-06-15 15:20:14,093 | WARNING | Book id:9 borrowed by 4
+2026-06-15 15:20:14,093 | INFO | {'error': 'you cannot borrow this book because its  borrowed'}
+2026-06-15 15:20:14,093 | WARNING | book alrredy borred
+2026-06-15 15:20:55,632 | WARNING | Book id:10 borrowed by 4
+2026-06-15 15:20:55,632 | INFO | {'error': 'you cannot borrow this book because its  borrowed'}
+2026-06-15 15:20:55,633 | WARNING | book alrredy borred
+2026-06-15 15:21:55,850 | INFO | testing the logger system
+2026-06-15 15:22:02,576 | INFO | testing the logger system
+2026-06-15 15:22:06,196 | WARNING | Book id:10 borrowed by 4
+2026-06-15 15:22:06,196 | INFO | {'error': 'you cannot borrow this book because its  borrowed'}
+2026-06-15 15:22:06,196 | WARNING | book alrredy borred
+2026-06-15 15:25:10,720 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:25:10,721 | WARNING | book alrredy borred
+2026-06-15 15:25:13,448 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:25:13,448 | WARNING | book alrredy borred
+2026-06-15 15:25:29,574 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:25:29,575 | WARNING | book alrredy borred
+2026-06-15 15:25:32,991 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:25:32,994 | WARNING | book alrredy borred
+2026-06-15 15:25:40,200 | INFO | test
+2026-06-15 15:25:40,261 | INFO | book id:9 borrowed by 1
+2026-06-15 15:25:40,262 | INFO | success activated
+2026-06-15 15:25:45,463 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:25:45,464 | WARNING | book alrredy borred
+2026-06-15 15:26:02,588 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:26:02,589 | WARNING | book alrredy borred
+2026-06-15 15:26:18,045 | INFO | {'error': 'book not found'}
+2026-06-15 15:26:18,046 | WARNING | book not found
+2026-06-15 15:26:22,721 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:26:22,721 | WARNING | book alrredy borred
+2026-06-15 15:26:38,332 | WARNING | Book id:10 borrowed by 3
+2026-06-15 15:26:38,332 | INFO | {'error': 'you cannot borrow this book because its  borrowed'}
+2026-06-15 15:26:38,333 | WARNING | book alrredy borred
+2026-06-15 15:27:29,319 | INFO | testing the logger system
+2026-06-15 15:27:35,975 | INFO | testing the logger system
+2026-06-15 15:27:40,485 | INFO | testing the logger system
+2026-06-15 15:27:48,360 | INFO | testing the logger system
+2026-06-15 15:27:57,553 | INFO | testing the logger system
+2026-06-15 15:27:59,093 | WARNING | member not avaliable to borrow
+2026-06-15 15:27:59,093 | INFO | {'error': 'not avaliable to borrow'}
+2026-06-15 15:27:59,094 | WARNING | member not avaliable to borrow
+2026-06-15 15:28:19,637 | INFO | testing the logger system
+2026-06-15 15:28:20,825 | WARNING | member not avaliable to borrow
+2026-06-15 15:28:20,826 | INFO | {'error': 'not avaliable to borrow'}
+2026-06-15 15:28:20,826 | WARNING | member not avaliable to borrow
+2026-06-15 15:28:34,431 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:28:34,433 | WARNING | book alrredy borred
+2026-06-15 15:28:44,352 | INFO | {'error': 'book not found'}
+2026-06-15 15:28:44,353 | WARNING | book not found
+2026-06-15 15:28:50,641 | INFO | {'error': 'member not found'}
+2026-06-15 15:28:50,641 | WARNING | member not found
+2026-06-15 15:29:07,037 | INFO | testing the logger system
+2026-06-15 15:29:20,208 | INFO | testing the logger system
+2026-06-15 15:29:22,703 | INFO | testing the logger system
+2026-06-15 15:29:40,171 | INFO | testing the logger system
+2026-06-15 15:29:51,303 | INFO | testing the logger system
+2026-06-15 15:29:52,755 | INFO | testing the logger system
+2026-06-15 15:29:55,999 | INFO | testing the logger system
+2026-06-15 15:30:01,537 | INFO | {'error': 'member not found'}
+2026-06-15 15:30:01,537 | WARNING | member not found
+2026-06-15 15:30:18,896 | INFO | {'error': 'not avaiable'}
+2026-06-15 15:30:18,897 | WARNING | book alrredy borred
+2026-06-15 15:30:52,401 | WARNING | member not avaliable to borrow
+2026-06-15 15:30:52,402 | INFO | {'error': 'not avaliable to borrow'}
+2026-06-15 15:30:52,402 | WARNING | member not avaliable to borrow
+2026-06-15 15:31:06,742 | INFO | testing the logger system
+2026-06-15 15:31:47,194 | INFO | testing the logger system
+2026-06-15 15:31:49,867 | INFO | testing the logger system
+2026-06-15 15:31:51,822 | INFO | testing the logger system
+2026-06-15 15:32:27,966 | INFO | testing the logger system
+2026-06-15 15:32:29,077 | INFO | testing the logger system
+2026-06-15 15:32:36,471 | INFO | testing the logger system
+2026-06-15 15:32:39,444 | INFO | testing the logger system
+2026-06-15 15:33:13,655 | INFO | testing the logger system
+2026-06-15 15:34:23,981 | WARNING | book alrredy borred
+2026-06-15 15:36:48,347 | INFO | testing the logger system
+2026-06-15 15:36:49,537 | INFO | testing the logger system
+2026-06-15 15:37:15,641 | INFO | testing the logger system
+2026-06-15 15:37:19,234 | INFO | testing the logger system
+2026-06-15 15:37:21,125 | INFO | testing the logger system
+2026-06-15 15:37:23,028 | INFO | testing the logger system
+2026-06-15 15:37:26,350 | INFO | testing the logger system
+2026-06-15 15:37:27,929 | INFO | testing the logger system
+2026-06-15 15:37:31,506 | INFO | testing the logger system
+2026-06-15 15:37:43,088 | INFO | testing the logger system
+2026-06-15 15:38:38,967 | INFO | testing the logger system
+2026-06-15 15:38:40,176 | INFO | testing the logger system
+2026-06-15 15:39:43,235 | INFO | testing the logger system
+2026-06-15 15:49:48,553 | INFO | testing the logger system
+2026-06-15 15:49:59,440 | INFO | {'borrowed_by_member_id': 56}
+2026-06-15 15:49:59,450 | INFO | book id:1 is avaliabe
+2026-06-15 15:50:42,112 | INFO | testing the logger system
+2026-06-15 15:50:57,723 | INFO | testing the logger system
+2026-06-15 15:51:19,605 | INFO | 2
+2026-06-15 15:51:19,656 | INFO | book id:2 is avaliabe
+2026-06-15 15:51:45,329 | INFO | testing the logger system
+2026-06-15 15:51:48,894 | INFO | testing the logger system
+2026-06-15 15:52:01,607 | INFO | testing the logger system
+2026-06-15 15:52:06,655 | INFO | testing the logger system
+2026-06-15 15:52:45,660 | INFO | testing the logger system
+2026-06-15 15:54:52,842 | INFO | testing the logger system
+2026-06-15 15:55:09,429 | INFO | testing the logger system
+2026-06-15 15:55:19,540 | INFO | testing the logger system
+2026-06-15 15:55:22,628 | INFO | testing the logger system
+2026-06-15 15:55:23,797 | INFO | testing the logger system
+2026-06-15 15:55:32,701 | INFO | testing the logger system
+2026-06-15 15:56:07,817 | INFO | testing the logger system
+2026-06-15 15:56:27,468 | INFO | testing the logger system
+2026-06-15 15:57:00,581 | INFO | testing the logger system
+2026-06-15 15:57:10,464 | INFO | testing the logger system
+2026-06-15 15:57:25,905 | INFO | testing the logger system
+2026-06-15 15:58:06,640 | INFO | testing the logger system
+2026-06-15 15:58:08,892 | INFO | testing the logger system
+2026-06-15 15:58:41,252 | INFO | testing the logger system
+2026-06-15 15:59:17,477 | INFO | testing the logger system
+2026-06-15 15:59:20,465 | INFO | testing the logger system
+2026-06-15 15:59:34,745 | INFO | testing the logger system
+2026-06-15 16:00:04,180 | INFO | testing the logger system
+2026-06-15 16:00:14,644 | INFO | testing the logger system
+2026-06-15 16:00:20,344 | INFO | testing the logger system
+2026-06-15 16:00:23,288 | INFO | testing the logger system
+2026-06-15 16:00:27,133 | INFO | testing the logger system
+2026-06-15 16:00:28,244 | INFO | testing the logger system
+2026-06-15 16:00:32,578 | INFO | testing the logger system
+2026-06-15 16:00:35,164 | INFO | testing the logger system
+2026-06-15 16:00:38,868 | INFO | testing the logger system
+2026-06-15 16:01:01,995 | INFO | testing the logger system
+2026-06-15 16:01:07,638 | INFO | testing the logger system
+2026-06-15 16:01:15,484 | INFO | testing the logger system
+2026-06-15 16:01:39,362 | INFO | testing the logger system
+2026-06-15 16:01:40,920 | INFO | testing the logger system
+2026-06-15 16:01:47,292 | INFO | testing the logger system
+2026-06-15 16:01:55,404 | INFO | testing the logger system
+2026-06-15 16:02:02,884 | INFO | testing the logger system
+2026-06-15 16:02:05,228 | INFO | testing the logger system
+2026-06-15 16:02:07,394 | INFO | testing the logger system
+2026-06-15 16:02:11,446 | INFO | testing the logger system
+2026-06-15 16:02:12,274 | INFO | testing the logger system
+2026-06-15 16:02:17,019 | INFO | testing the logger system
+2026-06-15 16:02:18,668 | INFO | testing the logger system
+2026-06-15 16:02:22,853 | INFO | testing the logger system
+2026-06-15 16:02:26,573 | INFO | testing the logger system
+2026-06-15 16:02:30,933 | INFO | testing the logger system
+2026-06-15 16:02:34,606 | INFO | testing the logger system
+2026-06-15 16:02:44,778 | WARNING | book not borrowed
+2026-06-15 16:02:55,630 | INFO | book id:3 is avaliabe
+2026-06-15 16:03:00,322 | WARNING | book not borrowed
+2026-06-15 16:03:16,286 | WARNING | you not borred this book
+2026-06-15 16:03:28,842 | WARNING | member not found
+2026-06-15 16:03:56,797 | INFO | book id:1 borrowed by 5
+2026-06-15 16:03:56,797 | INFO | success activated
+2026-06-15 16:04:17,611 | WARNING | you not borred this book
+2026-06-15 16:04:24,762 | INFO | book id:1 is avaliabe
+2026-06-15 16:04:31,419 | WARNING | you not borred this book
+2026-06-15 16:04:37,445 | WARNING | you not borred this book
+2026-06-15 16:04:52,629 | WARNING | you not borred this book
+2026-06-15 16:05:27,658 | INFO | book id:4 is avaliabe
+2026-06-15 16:05:33,827 | WARNING | book not borrowed
+2026-06-15 16:05:51,562 | WARNING | you not borred this book
+2026-06-15 16:05:57,188 | WARNING | you not borred this book
+2026-06-15 16:06:56,792 | INFO | testing the logger system
+2026-06-15 16:07:21,030 | INFO | testing the logger system
+2026-06-15 16:08:54,651 | WARNING | book not borrowed
+2026-06-15 16:09:00,227 | WARNING | member not found
+2026-06-15 16:09:32,398 | INFO | testing the logger system
+2026-06-15 16:09:34,854 | INFO | testing the logger system
+2026-06-15 16:09:46,083 | INFO | testing the logger system
+2026-06-15 16:09:48,560 | INFO | testing the logger system
+2026-06-15 16:09:53,966 | INFO | testing the logger system
+2026-06-15 16:10:00,030 | INFO | testing the logger system
+2026-06-15 16:10:01,998 | INFO | testing the logger system
+2026-06-15 16:10:14,958 | INFO | testing the logger system
+2026-06-15 16:10:18,583 | INFO | testing the logger system
+2026-06-15 16:10:34,178 | INFO | testing the logger system
+2026-06-15 16:10:37,201 | INFO | testing the logger system
+2026-06-15 16:11:05,614 | INFO | testing the logger system
+2026-06-15 16:11:08,199 | INFO | testing the logger system
+2026-06-15 16:11:47,625 | INFO | testing the logger system
+2026-06-15 16:11:57,136 | INFO | testing the logger system
+2026-06-15 16:13:17,333 | INFO | connect by darabase
+2026-06-15 16:13:17,334 | INFO | trying to get all books
+2026-06-15 16:13:17,351 | INFO | success get all
+2026-06-15 16:13:31,688 | INFO | trying to get all members
+2026-06-15 16:13:45,795 | INFO | book id:1 borrowed by 1
+2026-06-15 16:13:45,795 | INFO | success activated
+2026-06-15 16:14:11,548 | INFO | testing the logger system
+2026-06-15 16:14:15,561 | INFO | testing the logger system
+2026-06-15 16:14:26,825 | INFO | book id:1 is avaliabe
+2026-06-15 16:14:40,862 | INFO | testing the logger system
+2026-06-15 16:14:42,702 | INFO | testing the logger system
+2026-06-15 16:14:43,989 | INFO | testing the logger system
+2026-06-15 16:14:46,388 | INFO | testing the logger system
+2026-06-15 16:14:47,888 | INFO | testing the logger system
+2026-06-15 16:14:50,655 | INFO | testing the logger system
+2026-06-15 16:14:52,174 | INFO | testing the logger system
+2026-06-15 16:14:53,372 | INFO | testing the logger system
+2026-06-15 16:15:05,859 | INFO | testing the logger system
+2026-06-15 16:15:10,132 | INFO | testing the logger system
+2026-06-15 16:15:11,364 | INFO | testing the logger system
+2026-06-15 16:15:16,117 | INFO | testing the logger system
+2026-06-15 16:15:17,507 | INFO | testing the logger system
+2026-06-15 16:15:18,985 | WARNING | book not borrowed
+2026-06-15 16:15:19,917 | WARNING | book not borrowed
+2026-06-15 16:15:21,918 | WARNING | book not borrowed
+2026-06-15 16:15:22,770 | WARNING | book not borrowed
+2026-06-15 16:15:41,765 | INFO | book id:1 borrowed by 1
+2026-06-15 16:15:41,766 | INFO | success activated
+2026-06-15 16:15:59,389 | INFO | book id:2 borrowed by 1
+2026-06-15 16:15:59,389 | INFO | success activated
+2026-06-15 16:16:32,049 | WARNING | book not avaliable
+2026-06-15 16:16:48,867 | INFO | book id:1 is avaliabe
+2026-06-15 16:17:33,196 | WARNING | book not avaliable
+2026-06-15 16:17:40,665 | INFO | book id:2 is avaliabe
+2026-06-15 16:17:47,402 | INFO | book id:2 borrowed by 1
+2026-06-15 16:17:47,402 | INFO | success activated
+2026-06-15 16:18:37,574 | INFO | book id:1 borrowed by 1
+2026-06-15 16:18:37,574 | INFO | success activated
+2026-06-15 16:20:26,208 | INFO | trying to get member id:1
+2026-06-15 16:20:26,226 | INFO | 1 success get
+2026-06-15 16:25:34,622 | INFO | testing the logger system
+2026-06-15 16:25:36,511 | INFO | testing the logger system
+2026-06-15 16:25:38,466 | INFO | testing the logger system
+2026-06-15 16:25:51,121 | INFO | testing the logger system
+2026-06-15 16:25:52,632 | INFO | testing the logger system
+2026-06-15 16:25:55,651 | INFO | testing the logger system
+2026-06-15 16:27:56,303 | INFO | testing the logger system
+2026-06-15 16:27:56,938 | INFO | testing the logger system
+2026-06-15 16:28:07,428 | WARNING | book not avaliable
+2026-06-15 16:28:18,751 | WARNING | book not avaliable
+2026-06-15 16:29:15,732 | INFO | testing the logger system
+2026-06-15 16:29:26,682 | INFO | testing the logger system
+2026-06-15 16:29:27,450 | WARNING | book not avaliable
+2026-06-15 16:29:36,540 | INFO | testing the logger system
+2026-06-15 16:29:44,440 | INFO | testing the logger system
+2026-06-15 16:29:48,408 | INFO | testing the logger system
+2026-06-15 16:30:00,600 | INFO | testing the logger system
+2026-06-15 16:30:06,970 | WARNING | book not avaliable
+2026-06-15 16:30:26,330 | INFO | testing the logger system
+2026-06-15 16:30:34,481 | INFO | testing the logger system
+2026-06-15 16:30:36,038 | INFO | testing the logger system
+2026-06-15 16:30:48,492 | INFO | testing the logger system
+2026-06-15 16:30:49,647 | INFO | testing the logger system
+2026-06-15 16:30:53,806 | WARNING | book not avaliable
+2026-06-15 16:30:56,055 | WARNING | book not avaliable
+2026-06-15 16:31:03,305 | INFO | book id:3 borrowed by 1
+2026-06-15 16:31:03,305 | INFO | success activated
+2026-06-15 16:31:18,724 | INFO | testing the logger system
+2026-06-15 16:31:20,263 | INFO | testing the logger system
+2026-06-15 16:31:27,927 | INFO | testing the logger system
+2026-06-15 16:31:28,747 | WARNING | book not avaliable
+2026-06-15 16:31:42,418 | INFO | testing the logger system
+2026-06-15 16:31:43,603 | INFO | testing the logger system
+2026-06-15 16:31:52,134 | INFO | testing the logger system
+2026-06-15 16:32:25,554 | WARNING | book not avaliable
+2026-06-15 16:32:41,127 | INFO | testing the logger system
+2026-06-15 16:32:44,626 | INFO | testing the logger system
+2026-06-15 16:32:54,075 | INFO | testing the logger system
+2026-06-15 16:33:15,238 | INFO | testing the logger system
+2026-06-15 16:33:27,507 | WARNING | book not avaliable
+2026-06-15 16:33:32,618 | INFO | book id:4 borrowed by 1
+2026-06-15 16:33:32,618 | INFO | success activated
+2026-06-15 16:34:21,824 | INFO | testing the logger system
+2026-06-15 16:34:23,693 | INFO | testing the logger system
+2026-06-15 16:34:31,840 | INFO | testing the logger system
+2026-06-15 16:34:34,065 | INFO | testing the logger system
+2026-06-15 16:34:52,905 | INFO | testing the logger system
+2026-06-15 16:34:55,223 | INFO | testing the logger system
+2026-06-15 16:34:57,890 | WARNING | book not avaliable
+2026-06-15 16:35:10,603 | INFO | book id:2 is avaliabe
+2026-06-15 16:35:18,506 | INFO | book id:3 is avaliabe
+2026-06-15 16:35:21,265 | WARNING | you not borred this book
+2026-06-15 16:35:29,596 | INFO | book id:2 borrowed by 1
+2026-06-15 16:35:29,596 | INFO | success activated
+2026-06-15 16:35:34,147 | INFO | book id:3 borrowed by 1
+2026-06-15 16:35:34,148 | INFO | success activated
+2026-06-15 16:42:04,694 | INFO | testing the logger system
+2026-06-15 16:42:05,315 | INFO | testing the logger system
+2026-06-15 16:42:54,188 | INFO | testing the logger system
+2026-06-15 16:43:26,174 | INFO | testing the logger system
+2026-06-15 16:43:39,262 | INFO | testing the logger system
+2026-06-15 16:43:43,181 | INFO | testing the logger system
+2026-06-15 16:43:47,912 | INFO | testing the logger system
+2026-06-15 16:44:24,114 | INFO | testing the logger system
+2026-06-15 16:44:35,089 | INFO | testing the logger system
+2026-06-15 16:46:14,379 | INFO | testing the logger system
+2026-06-15 16:46:21,707 | INFO | testing the logger system
+2026-06-15 16:46:25,709 | INFO | testing the logger system
+2026-06-15 16:47:02,033 | INFO | testing the logger system
+2026-06-15 16:47:13,475 | INFO | testing the logger system
+2026-06-15 16:47:18,194 | INFO | testing the logger system
+2026-06-15 16:47:23,301 | INFO | testing the logger system
+2026-06-15 16:47:32,275 | INFO | testing the logger system
+2026-06-15 16:47:40,557 | INFO | testing the logger system
+2026-06-15 16:47:50,979 | INFO | testing the logger system
+2026-06-15 16:47:56,409 | INFO | testing the logger system
+2026-06-15 16:47:59,370 | INFO | testing the logger system
+2026-06-15 16:48:09,188 | INFO | testing the logger system
+2026-06-15 16:48:12,505 | INFO | testing the logger system
+2026-06-15 16:48:14,480 | INFO | testing the logger system
+2026-06-15 16:48:16,132 | INFO | testing the logger system
+2026-06-15 16:48:39,529 | INFO | testing the logger system
+2026-06-15 16:48:40,922 | INFO | testing the logger system
+2026-06-15 16:48:41,988 | INFO | testing the logger system
+2026-06-15 16:49:04,559 | INFO | testing the logger system
+2026-06-15 16:49:08,581 | INFO | testing the logger system
+2026-06-15 16:49:13,287 | INFO | testing the logger system
+2026-06-15 16:49:17,130 | INFO | testing the logger system
+2026-06-15 16:49:32,202 | INFO | trying to get all members

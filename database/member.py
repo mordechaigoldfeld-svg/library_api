@@ -68,9 +68,6 @@ class MemeberRepository:
         return total
                 
             
-            
-        
-        
        
     
     
@@ -94,3 +91,10 @@ class MemeberRepository:
         logger.warning(f"id:{id} not found")    
         return {"error":"id not found"},0   
             
+    
+    
+    def top_member(self):
+        self.db.get_connection()
+        cursor=self.db.connection.cursor(dictionary=True)
+        cursor.execute("select id as member_id, total_borrows as borrowed from members order by total_borrows desc limit 1")
+        return cursor.fetchone()        
